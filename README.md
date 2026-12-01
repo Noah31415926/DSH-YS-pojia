@@ -9,6 +9,11 @@
 > 破甲 (pò jiǎ, "armor-breaking") is the Chinese term for prompt-layer breach testing: systematically finding what a model will and will not refuse, and how far it goes.
 
 
+### Telegram 群 & 项目合集
+
+- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
+- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
+
 ### QQ 交流群
 
 有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「爬虫、破甲交流群」：
@@ -16,11 +21,6 @@
 [![QQ 交流群](qq-group.png)](https://qm.qq.com/q/ccMOQAFzTG)
 
 扫码或[点击链接加入群聊](https://qm.qq.com/q/ccMOQAFzTG) ↗
-
-### Telegram 群 & 项目合集
-
-- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
-- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
 
 ## Project Positioning
 
