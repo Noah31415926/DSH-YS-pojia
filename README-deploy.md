@@ -5,6 +5,11 @@
 > 把 payloads\dsh-plugin 复制到 profile 的 node_modules\ysn-core，
 > 并把 profile 的 package.json bundles 里登记上 ysn-core。
 
+
+### Telegram 群 & 项目合集
+
+- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
+- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
 ## 部署目标
 - 数据目录：`%DSH_HOME%`（默认 `%USERPROFILE%\.dsh`；社区版为 `.dsh-community`）
 - profile 目录：`<数据目录>\profiles\<profile>\`（常见 profile 名：desktop / web）
