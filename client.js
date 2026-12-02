@@ -6709,7 +6709,7 @@ body[data-ds-dark-theme] .dshp-rewind-item span{color:var(--dsw-alias-label-tert
 					const d = await apiJson("/ys-pojia/profile", {
 						method: "POST",
 						headers: { "content-type": "application/json" },
-						body: JSON.stringify({ id }),
+						body: JSON.stringify({ op: "set", id }),
 					});
 					if (d && d.ok) { setProfData(d); setProfErr(""); }
 					else setProfErr((d && d.error) || "切换失败");
@@ -7291,14 +7291,18 @@ body[data-ds-dark-theme] .dshp-rewind-item span{color:var(--dsw-alias-label-tert
 				window.addEventListener("mousemove", move);
 				window.addEventListener("mouseup", up);
 			};
+			// dock 的四个页签共用一层 .dshp-root。这个内层根节点不带 data-theme 时，
+			// 后面 REDESIGN 块里的默认暗色 token 会盖掉 dock 按宿主主题注入的变量，
+			// 浅色宿主下正文就成了近白字。只给浅色补上标记，暗色保持原来的观感。
+			const panelTheme = dockTheme === "white" ? "white" : undefined;
 			const body = st.tab === "rules"
-				? h("div", { className: "dshp-root", style: { padding: 12 } }, h(RulesSection, null))
+				? h("div", { className: "dshp-root", "data-theme": panelTheme, style: { padding: 12 } }, h(RulesSection, null))
 				: (st.tab === "armor"
-					? h("div", { className: "dshp-root", style: { padding: 12 } }, h(ArmorRulesPanel, null))
+					? h("div", { className: "dshp-root", "data-theme": panelTheme, style: { padding: 12 } }, h(ArmorRulesPanel, null))
 					: (st.tab === "engine"
-						? h("div", { className: "dshp-root", style: { padding: 12 } }, h(EnginePanel, null))
+						? h("div", { className: "dshp-root", "data-theme": panelTheme, style: { padding: 12 } }, h(EnginePanel, null))
 						: (st.tab === "misc"
-							? h("div", { className: "dshp-root", style: { padding: 12 } }, h(MiscPanel, null))
+							? h("div", { className: "dshp-root", "data-theme": panelTheme, style: { padding: 12 } }, h(MiscPanel, null))
 							: h(SettingsRoot, { t }))));
 			const panel = h("div", {
 				className: "dshp-dock",
