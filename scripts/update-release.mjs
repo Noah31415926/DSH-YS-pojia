@@ -2,6 +2,7 @@
 // 用法: node scripts/update-release.mjs <token> <release-id> <notes-file>
 
 import { readFileSync } from "node:fs";
+import { GITHUB_API, GITHUB_REPOSITORY } from "./release-config.mjs";
 
 const token = process.argv[2];
 const releaseId = process.argv[3];
@@ -16,7 +17,7 @@ const body = readFileSync(notesFile, "utf8");
 const payload = JSON.stringify({ body });
 
 const res = await fetch(
-  "https://api.github.com/repos//releases/" + releaseId,
+  `${GITHUB_API}/repos/${GITHUB_REPOSITORY}/releases/${releaseId}`,
   {
     method: "PATCH",
     headers: {

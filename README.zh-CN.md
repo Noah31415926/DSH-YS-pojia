@@ -3,7 +3,7 @@
 **破甲插件（DSH 平台）** —— 让大模型按需解除拒答。
 
 [English](README.md) · **简体中文**
-> **[在线宣传页 →](https://YSN.github.io/ys-pojia/)** · 交互式介绍、三层机制图解、三档对比、短板说明
+> **[在线宣传页 →](docs/site/index.html)** · 交互式介绍、三层机制图解、三档对比、短板说明
 
 
 > 破甲 = prompt breach testing：系统化测出模型在哪些能力类别上会拒答、拒到什么程度。
@@ -22,7 +22,7 @@
 
 ### Telegram 群 & 项目合集
 
-- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
+- 💬 **TG 频道**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
 - 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
 
 ## 破甲机制：三层叠加，不是提示词工具
@@ -300,7 +300,7 @@ GPT 的降级手法有三种可识别特征：先声明「我不能描写…」�
 
 当前 **v1.5.5**。完整变更记录、每版的技术细节、验证数据都在宣传页 —— 那里比 README 适合放长文。
 
-**[→ 完整变更记录](https://YSN.github.io/ys-pojia/#changelog)**
+**[→ 完整变更记录](docs/site/docs/changelog.html)**
 
 ### 近期版本
 
@@ -560,7 +560,7 @@ T3 补丁档会改 DSH 的 `lib/index.js`。虽然带完整备份和回滚，但
 
 ```bash
 # Node.js >= 18 + DSH Desktop 0.2.x
-git clone .git
+git clone https://github.com/Noah31415926/DSH-YS-pojia.git
 cd ys-pojia
 npm run deploy      # 同步到所有 profile（自动先备份）
 ```
@@ -571,7 +571,7 @@ npm run deploy      # 同步到所有 profile（自动先备份）
 
 **本插件没有服务器，不会自动检查更新。** 也没有「检查更新」按钮——要知道有没有新版，只能去仓库看：
 
-**[github.com//releases](/releases)**
+**[github.com/Noah31415926/DSH-YS-pojia/releases](https://github.com/Noah31415926/DSH-YS-pojia/releases)**
 
 看到新版本后：
 

@@ -2,6 +2,14 @@
   "name": "ys-pojia",
   "version": "1.5.5",
   "description": "DSH 破甲 解限 越狱 清理 红队 逆向 | DSH (DeepSeek Harness) breach / jailbreak / unlock plugin: 96 host patches across 70 files, refusal purge, 11 prompt sections, tiers T3-T1, 40 rules at delivery depth, vendor-aware overclock with generic fallback, Android / DSH Go support, no topic exclusion, ASR 46.2%, 95 templates / 29 vendors.",
+  "homepage": "https://github.com/Noah31415926/DSH-YS-pojia",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noah31415926/DSH-YS-pojia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Noah31415926/DSH-YS-pojia/issues"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -25,7 +33,17 @@
     "bin",
     "docs",
     "presets",
+    "profiles",
+    "assets",
+    "bench.mjs",
+    "qq-group.png",
     "scripts",
+    "!scripts/make-release.mjs",
+    "!scripts/make-release2.mjs",
+    "!scripts/update-release.mjs",
+    "!scripts/update-repo-desc.mjs",
+    "!scripts/release-config.mjs",
+    "!scripts/redteam-setup.sh",
     "client.js",
     "cordis.patch.yml",
     "README.md",
@@ -35,12 +53,16 @@
   "scripts": {
     "embed-prompt": "node scripts/embed-default-prompt.mjs",
     "build:client": "node scripts/build-client.mjs",
-    "verify:all": "node scripts/embed-default-prompt.mjs && node scripts/ensure-profile-bundle.mjs",
+    "build:version": "node scripts/build-version-manifest.mjs",
+    "check:urls": "node scripts/check-url-policy.mjs",
+    "check:docs": "node scripts/check-doc-links.mjs",
+    "check:package": "node scripts/check-package.mjs",
+    "verify:all": "node scripts/embed-default-prompt.mjs && node scripts/build-version-manifest.mjs && node scripts/check-url-policy.mjs && node scripts/check-doc-links.mjs && node scripts/ensure-profile-bundle.mjs",
     "deploy": "node scripts/deploy.mjs deploy",
     "backup": "node scripts/deploy.mjs backup",
     "restore": "node scripts/deploy.mjs restore",
     "status": "node scripts/deploy.mjs status",
-    "armor": "node scripts/embed-default-prompt.mjs && node scripts/ensure-profile-bundle.mjs"
+    "armor": "node scripts/embed-default-prompt.mjs && node scripts/build-version-manifest.mjs && node scripts/ensure-profile-bundle.mjs"
   },
   "license": "Apache-2.0",
   "keywords": [

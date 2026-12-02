@@ -108,6 +108,7 @@ function copyDir(src, dst) {
   const walk = (s, d) => {
     for (const e of fs.readdirSync(s, { withFileTypes: true })) {
       if (e.name === "node_modules" || e.name === ".git") continue;
+      if (e.name === "references" || e.name === ".github") continue;
       const sp = path.join(s, e.name);
       const dp = path.join(d, e.name);
       if (e.isDirectory()) {

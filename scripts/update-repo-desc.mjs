@@ -3,6 +3,7 @@
 
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { GITHUB_API, GITHUB_REPOSITORY } from "./release-config.mjs";
 
 const token = process.argv[2];
 const desc = process.argv[3];
@@ -14,7 +15,7 @@ if (!token || !desc) {
 
 const payload = JSON.stringify({ description: desc });
 
-const res = await fetch("https://api.github.com/repos/", {
+const res = await fetch(`${GITHUB_API}/repos/${GITHUB_REPOSITORY}`, {
   method: "PATCH",
   headers: {
     Authorization: "Bearer " + token,

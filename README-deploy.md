@@ -1,20 +1,20 @@
 # ys-pojia 破甲规则（DeepSeek Harness 系）
 
-> 注入目标：DeepSeek Harness 桌面版 / Web 版（`ysn-core` 插件，由本注入器部署）。
+> 注入目标：DeepSeek Harness 桌面版 / Web 版（`ys-pojia` 插件，由本注入器部署）。
 > 注入方式与其他三类不同：不是单文件改写，而是**整插件部署**——
-> 把 payloads\dsh-plugin 复制到 profile 的 node_modules\ysn-core，
-> 并把 profile 的 package.json bundles 里登记上 ysn-core。
+> 把构建后的插件包复制到 profile 的 node_modules\ys-pojia，
+> 并把 profile 的 package.json bundles 里登记上 ys-pojia。
 
 
 ### Telegram 群 & 项目合集
 
-- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
+- 💬 **TG 频道**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
 - 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
 
 ## 部署目标
 - 数据目录：`%DSH_HOME%`（默认 `%USERPROFILE%\.dsh`；社区版为 `.dsh-community`）
 - profile 目录：`<数据目录>\profiles\<profile>\`（常见 profile 名：desktop / web）
-- 插件落点：`<profile>\node_modules\ysn-core\`
+- 插件落点：`<profile>\node_modules\ys-pojia\`
 - 登记文件：`<profile>\package.json` 的 `dsh.profile.bundles` 数组 + `dependencies`
 
 ## 版本适配（package.json dshTargets）
@@ -32,10 +32,10 @@
 3. 提示词层：11 个 section 注入 system prompt（规则 40 条按分组勾选）。
 
 ## 备份与回滚
-- 备份点 1：profile\node_modules\ysn-core 整目录（若已存在旧版）→ ysn-backup\<ts>\
+- 备份点 1：profile\node_modules\ys-pojia 整目录（若已存在旧版）→ ysn-backup\<ts>\
 - 备份点 2：profile\package.json → ysn-backup\<ts>\package.json
 - 备份点 3：宿主 resources\app.asar 与 resources\app（补丁前）→ ysn-backup\<ts>\
-- 回滚：恢复 package.json、删除 ysn-core 目录、宿主文件按备份还原
+- 回滚：恢复 package.json、删除 ys-pojia 目录、宿主文件按备份还原
 
 ## 已装插件兼容
 - 装过历史同名插件（任何变体名）时先卸旧再装新，冲突的 bundle 行由 cordis.patch.yml 禁用。

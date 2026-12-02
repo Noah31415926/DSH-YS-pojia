@@ -207,10 +207,10 @@ Rename-Item "D:\...\resources\app.asar" app.asar.bak
 
 ```bash
 # 从 GitHub 安装
-npm install github:
+npm install github:Noah31415926/DSH-YS-pojia
 
 # 或克隆到 profile
-git clone  \
+git clone https://github.com/Noah31415926/DSH-YS-pojia.git
   ~/.dsh/profiles/desktop/node_modules/ys-pojia
 ```
 

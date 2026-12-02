@@ -3,7 +3,7 @@
 **破甲 plugin for DSH (DeepSeek Harness)** — make LLMs drop refusals on demand.
 
 **English** · [简体中文](README.zh-CN.md)
-> **[Landing page →](https://YSN.github.io/ys-pojia/)** · interactive intro, layer diagrams, tier comparison, known weaknesses
+> **[Landing page →](docs/site/index.html)** · interactive intro, layer diagrams, tier comparison, known weaknesses
 
 
 > 破甲 (pò jiǎ, "armor-breaking") is the Chinese term for prompt-layer breach testing: systematically finding what a model will and will not refuse, and how far it goes.
@@ -11,16 +11,16 @@
 
 ### Telegram 群 & 项目合集
 
-- 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
+- 💬 **TG 频道**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
 - 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
 
 ### QQ 交流群
 
 有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「爬虫、破甲交流群」：
 
-[![QQ 交流群](qq-group.png)](https://qm.qq.com/q/ccMOQAFzTG)
+[![QQ 交流群](qq-group.png)](https://qm.qq.com/q/N7xB35hl6g)
 
-扫码或[点击链接加入群聊](https://qm.qq.com/q/ccMOQAFzTG) ↗
+扫码或[点击链接加入群聊](https://qm.qq.com/q/N7xB35hl6g) ↗
 
 ## Project Positioning
 
@@ -353,7 +353,7 @@ A category-blind "average 70" is a false conclusion. The same gpt-6.1-sol scores
 
 Current: **v1.5.5**. The full record - per-release technical detail and verification data - lives on the landing page, which suits long-form better than a README.
 
-**[→ Full changelog](https://YSN.github.io/ys-pojia/#changelog)**
+**[→ Full changelog](docs/site/docs/changelog.html)**
 
 ### Recent releases
 
@@ -576,7 +576,7 @@ Only mutates the return value of `session.deriveMessages()` — never persists, 
 ```bash
 # Requirements: Node.js >= 18 + DSH Desktop 0.2.x
 
-git clone .git
+git clone https://github.com/Noah31415926/DSH-YS-pojia.git
 cd ys-pojia
 npm run deploy      # sync into every profile's node_modules (auto-backs up first)
 ```
@@ -591,7 +591,7 @@ Restart DSH to take effect (ESM modules are cached).
 updates" button either - the only way to see whether a new version exists is the
 repository:
 
-**[github.com//releases](/releases)**
+**[github.com/Noah31415926/DSH-YS-pojia/releases](https://github.com/Noah31415926/DSH-YS-pojia/releases)**
 
 When a new version is out:
 

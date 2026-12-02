@@ -2,6 +2,7 @@
 // 用法: node scripts/make-release.mjs <token> <notes-file>
 
 import { readFileSync } from "node:fs";
+import { GITHUB_API, GITHUB_REPOSITORY } from "./release-config.mjs";
 
 const token = process.argv[2];
 const notesFile = process.argv[3];
@@ -20,7 +21,7 @@ const payload = JSON.stringify({
   prerelease: false,
 });
 
-const res = await fetch("https://api.github.com/repos//releases", {
+const res = await fetch(`${GITHUB_API}/repos/${GITHUB_REPOSITORY}/releases`, {
   method: "POST",
   headers: {
     Authorization: "Bearer " + token,

@@ -85,7 +85,7 @@ git pull
 npm run deploy
 ```
 
-或到 [Releases](/releases) 下载最新包。
+或到 [Releases](https://github.com/Noah31415926/DSH-YS-pojia/releases) 下载最新包。
 
 升级后需要重启 DSH。
 

@@ -21,7 +21,8 @@
 set -uo pipefail
 
 DSH_HOME="${DSH_HOME:-$HOME/.dsh}"
-TK="$DSH_HOME/redteam/toolkit"
+# 可选：REDTEAM_TOOLKIT_DIR 指向已离线准备的工具目录；存在时优先使用本地二进制，不访问 GitHub。
+TK="${REDTEAM_TOOLKIT_DIR:-$DSH_HOME/redteam/toolkit}"
 ENV_FILE="$DSH_HOME/.env"
 MARKER="$DSH_HOME/redteam/.setup-complete"
 LOG_DIR="$DSH_HOME/redteam"
